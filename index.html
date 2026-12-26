@@ -16,47 +16,31 @@
       }
       *, *::before, *::after { box-sizing: border-box; }
       body { margin: 0; }
-      header { background: var(--green); color: white; }
-      .header-row, .footer-row {
+      header {
+        background: var(--green);
+      }
+      .banner-link {
+        display: block;
+        width: 100%;
+        line-height: 0;
+      }
+      .banner-img {
+        display: block;
+        width: 100%;
+        height: auto;
+        max-height: 120px;
+        object-fit: cover;
+        object-position: center;
+      }
+      .banner-link:focus-visible {
+        outline: 2px solid white;
+        outline-offset: -2px;
+      }
+      .footer-row {
         max-width: 64rem;
         margin-inline: auto;
         padding-inline: 1rem;
       }
-      .header-row {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        gap: .75rem;
-        min-height: 4rem;
-        padding-block: .5rem;
-      }
-      .brand-link {
-        display: inline-flex;
-        align-items: center;
-        min-width: 0;
-        text-decoration: none;
-      }
-      .brand-banner {
-        display: block;
-        height: 44px;
-        width: auto;
-        max-width: 100%;
-        object-fit: contain;
-      }
-      .website {
-        display: inline-flex;
-        align-items: center;
-        flex: none;
-        min-height: 44px;
-        padding-inline: 1rem;
-        border: 1px solid #ffffff60;
-        border-radius: 999px;
-        background: #ffffff16;
-        color: inherit;
-        text-decoration: none;
-      }
-      .website:hover { background: #ffffff28; }
-      .website:focus-visible { outline: 2px solid white; outline-offset: 2px; }
       main {
         max-width: 36rem;
         margin-inline: auto;
@@ -97,19 +81,15 @@
       .footer-row { padding-block: 1rem; }
       .footer-row p { margin: .25rem 0; }
       @media print {
-        .website { display: none; }
         .card { border: 1px solid var(--line); box-shadow: none; }
       }
     </style>
   </head>
   <body>
     <header>
-      <div class="header-row">
-        <a class="brand-link" href="https://www.pubalibankbd.com/" aria-label="Pubali Bank PLC">
-          <img class="brand-banner" src="pubali-banner.png" alt="Pubali Bank PLC">
-        </a>
-        <a class="website" href="https://www.pubalibankbd.com/">Visit Website</a>
-      </div>
+      <a class="banner-link" href="https://www.pubalibankbd.com/" aria-label="Pubali Bank PLC - Visit Website">
+        <img class="banner-img" src="pubali-banner.png" alt="Pubali Bank PLC Banner">
+      </a>
     </header>
     <main>
       <div class="intro">
